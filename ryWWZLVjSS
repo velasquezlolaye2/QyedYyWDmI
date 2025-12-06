@@ -1,0 +1,22 @@
+import random
+
+# Generate a list of 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in descending order
+random_numbers.sort(reverse=True)
+
+# Print the sorted list
+print(random_numbers)
+
+# Calculate the sum of all numbers in the list
+total = sum(random_numbers)
+
+# Find the maximum and minimum numbers in the list
+max_num = max(random_numbers)
+min_num = min(random_numbers)
+
+# Print the sum, maximum and minimum numbers
+print(f"Sum: {total}")
+print(f"Max: {max_num}")
+print(f"Min: {min_num}")
